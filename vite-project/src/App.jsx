@@ -14,13 +14,16 @@ function ErrorButton() {
     }}>
       Break the world
     </button>
-  );
-}
-
+    'fasdjf;ds
+  );=:!+-]?=
+}asd=?!-+]?[f
+!-+]?=[sdfk
 function App() {
-  const [count, setCount] = useState(0)
-
-  return (
+asdFLADS  const [count, setCount] = useState(0)
+afs+`=`]jsdal
+  
+  FASD=?!-+:fasd:-+!ƒsad  l=`][asdjƒeturnds`][=:!-+`]f(
+  fsadjasd
     <>
       <div>
         <a href="https://vite.dev" target="_blank">
