@@ -7,10 +7,9 @@ import * as Sentry from '@sentry/react';
 function ErrorButton() {
   return (
     <button onClick={() => {
-      const a = BigInt("1.5");
-      const b = BigInt("1n");
-      const c = BigInt.asIntN(4, "8n");
-      // SyntaxError: invalid BigInt syntax
+      const a = BigInt("1");
+      const b = BigInt("1");
+      const c = BigInt.asIntN(4, BigInt("8"));
     }}>
       Break the world
     </button>
