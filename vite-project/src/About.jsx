@@ -7,7 +7,7 @@ function About() {
       <h1>About</h1>
       <div className="card">
         <p>
-          This is a test React app built with Vite and instrumented with Sentry.
+          Test description, please change me
         </p>
         <p>
           <Link to="/">← Back to Home</Link>
