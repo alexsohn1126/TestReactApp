@@ -43,7 +43,7 @@ function Home() {
         Click on the Vite and React logos to learn more
       </p>
       <p>
-        <Link to="/about">Go to About page</Link>
+        <Link to="/about">Go to about page</Link>
       </p>
     </>
   )
